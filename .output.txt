@@ -1,0 +1,2721 @@
+Command timed out after 60s (default timeout applied by the system) and was forcibly terminated by the system. 
+The command did not fail or crash — it was killed because it exceeded the time limit. 
+If your command needs more time, retry the command and use the `timeout` parameter to extend the time limit.
+Command output:
+[INFO] Scanning for projects...
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/build-helper-maven-plugin/3.6.1/build-helper-maven-plugin-3.6.1.pom
+Progress (1): 1.0 kB
+Progress (1): 2.7 kB
+Progress (1): 6.0 kB
+Progress (1): 8.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/build-helper-maven-plugin/3.6.1/build-helper-maven-plugin-3.6.1.pom (8.1 kB at 8.6 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/mojo-parent/91/mojo-parent-91.pom
+Progress (1): 715 B
+Progress (1): 1.6 kB
+Progress (1): 5.2 kB
+Progress (1): 7.2 kB
+Progress (1): 8.9 kB
+Progress (1): 11 kB 
+Progress (1): 14 kB
+Progress (1): 17 kB
+Progress (1): 23 kB
+Progress (1): 27 kB
+Progress (1): 28 kB
+Progress (1): 31 kB
+Progress (1): 35 kB
+Progress (1): 38 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/mojo-parent/91/mojo-parent-91.pom (38 kB at 204 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.13.0/junit-bom-5.13.0.pom
+Progress (1): 908 B
+Progress (1): 2.3 kB
+Progress (1): 5.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.13.0/junit-bom-5.13.0.pom (5.6 kB at 44 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/build-helper-maven-plugin/3.6.1/build-helper-maven-plugin-3.6.1.jar
+Progress (1): 0.9/72 kB
+Progress (1): 2.3/72 kB
+Progress (1): 3.1/72 kB
+Progress (1): 4.5/72 kB
+Progress (1): 5.9/72 kB
+Progress (1): 7.3/72 kB
+Progress (1): 8.6/72 kB
+Progress (1): 10.0/72 kB
+Progress (1): 11/72 kB  
+Progress (1): 13/72 kB
+Progress (1): 14/72 kB
+Progress (1): 15/72 kB
+Progress (1): 17/72 kB
+Progress (1): 18/72 kB
+Progress (1): 20/72 kB
+Progress (1): 21/72 kB
+Progress (1): 22/72 kB
+Progress (1): 24/72 kB
+Progress (1): 25/72 kB
+Progress (1): 26/72 kB
+Progress (1): 28/72 kB
+Progress (1): 29/72 kB
+Progress (1): 31/72 kB
+Progress (1): 32/72 kB
+Progress (1): 33/72 kB
+Progress (1): 35/72 kB
+Progress (1): 36/72 kB
+Progress (1): 37/72 kB
+Progress (1): 39/72 kB
+Progress (1): 43/72 kB
+Progress (1): 47/72 kB
+Progress (1): 51/72 kB
+Progress (1): 56/72 kB
+Progress (1): 60/72 kB
+Progress (1): 64/72 kB
+Progress (1): 68/72 kB
+Progress (1): 72 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/build-helper-maven-plugin/3.6.1/build-helper-maven-plugin-3.6.1.jar (72 kB at 80 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.5.1/maven-help-plugin-3.5.1.pom
+Progress (1): 780 B
+Progress (1): 2.0 kB
+Progress (1): 5.0 kB
+Progress (1): 9.1 kB
+Progress (1): 10 kB 
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.5.1/maven-help-plugin-3.5.1.pom (10 kB at 60 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.5.1/maven-help-plugin-3.5.1.jar
+Progress (1): 3.8/65 kB
+Progress (1): 8.0/65 kB
+Progress (1): 12/65 kB 
+Progress (1): 16/65 kB
+Progress (1): 21/65 kB
+Progress (1): 24/65 kB
+Progress (1): 28/65 kB
+Progress (1): 33/65 kB
+Progress (1): 37/65 kB
+Progress (1): 41/65 kB
+Progress (1): 45/65 kB
+Progress (1): 49/65 kB
+Progress (1): 54/65 kB
+Progress (1): 58/65 kB
+Progress (1): 62/65 kB
+Progress (1): 65 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.5.1/maven-help-plugin-3.5.1.jar (65 kB at 54 kB/s)
+[INFO] 
+[INFO] ---------------< com.hospital:HospitalManagementSystem >----------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- help:3.5.1:effective-pom (default-cli) @ HospitalManagementSystem ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.13.1/maven-plugin-tools-generators-3.13.1.pom
+Progress (1): 841 B
+Progress (1): 3.6 kB
+Progress (1): 4.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.13.1/maven-plugin-tools-generators-3.13.1.pom (4.1 kB at 25 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools/3.13.1/maven-plugin-tools-3.13.1.pom
+Progress (1): 803 B
+Progress (1): 2.3 kB
+Progress (1): 4.1 kB
+Progress (1): 9.1 kB
+Progress (1): 13 kB 
+Progress (1): 17 kB
+Progress (1): 18 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools/3.13.1/maven-plugin-tools-3.13.1.pom (18 kB at 101 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.plexus/0.9.0.M3/org.eclipse.sisu.plexus-0.9.0.M3.pom
+Progress (1): 820 B
+Progress (1): 3.4 kB
+Progress (1): 10 kB 
+Progress (1): 17 kB
+Progress (1): 17 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.plexus/0.9.0.M3/org.eclipse.sisu.plexus-0.9.0.M3.pom (17 kB at 138 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/sisu-inject/0.9.0.M3/sisu-inject-0.9.0.M3.pom
+Progress (1): 777 B
+Progress (1): 2.7 kB
+Progress (1): 4.7 kB
+Progress (1): 8.0 kB
+Progress (1): 11 kB 
+Progress (1): 15 kB
+Progress (1): 19 kB
+Progress (1): 19 kB
+Progress (1): 23 kB
+Progress (1): 24 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/sisu-inject/0.9.0.M3/sisu-inject-0.9.0.M3.pom (24 kB at 184 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.inject/0.9.0.M3/org.eclipse.sisu.inject-0.9.0.M3.pom
+Progress (1): 804 B
+Progress (1): 3.7 kB
+Progress (1): 11 kB 
+Progress (1): 18 kB
+Progress (1): 20 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.inject/0.9.0.M3/org.eclipse.sisu.inject-0.9.0.M3.pom (20 kB at 187 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.17.2/jsoup-1.17.2.pom
+Progress (1): 791 B
+Progress (1): 2.2 kB
+Progress (1): 4.3 kB
+Progress (1): 7.4 kB
+Progress (1): 9.5 kB
+Progress (1): 12 kB 
+Progress (1): 15 kB
+Progress (1): 16 kB
+Progress (1): 16 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.17.2/jsoup-1.17.2.pom (16 kB at 157 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/4.0.0/maven-reporting-api-4.0.0.pom
+Progress (1): 791 B
+Progress (1): 2.4 kB
+Progress (1): 2.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/4.0.0/maven-reporting-api-4.0.0.pom (2.8 kB at 31 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/43/maven-shared-components-43.pom
+Progress (1): 811 B
+Progress (1): 2.3 kB
+Progress (1): 3.8 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-components/43/maven-shared-components-43.pom (3.8 kB at 32 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.3/plexus-interactivity-api-1.3.pom
+Progress (1): 1.6 kB
+Progress (1): 1.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.3/plexus-interactivity-api-1.3.pom (1.7 kB at 20 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity/1.3/plexus-interactivity-1.3.pom
+Progress (1): 1.3 kB
+Progress (1): 1.9 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity/1.3/plexus-interactivity-1.3.pom (1.9 kB at 18 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/16/plexus-16.pom
+Progress (1): 692 B
+Progress (1): 2.7 kB
+Progress (1): 6.4 kB
+Progress (1): 8.9 kB
+Progress (1): 11 kB 
+Progress (1): 14 kB
+Progress (1): 18 kB
+Progress (1): 21 kB
+Progress (1): 25 kB
+Progress (1): 28 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus/16/plexus-16.pom (28 kB at 188 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.1/junit-bom-5.10.1.pom
+Progress (1): 921 B
+Progress (1): 3.4 kB
+Progress (1): 5.6 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.1/junit-bom-5.10.1.pom (5.6 kB at 57 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.pom
+Progress (1): 880 B
+Progress (1): 4.2 kB
+Progress (1): 7.1 kB
+Progress (1): 10 kB 
+Progress (1): 14 kB
+Progress (1): 22 kB
+Progress (1): 25 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.pom (25 kB at 190 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream-parent/1.4.20/xstream-parent-1.4.20.pom
+Progress (1): 797 B
+Progress (1): 3.2 kB
+Progress (1): 5.9 kB
+Progress (1): 11 kB 
+Progress (1): 14 kB
+Progress (1): 19 kB
+Progress (1): 25 kB
+Progress (1): 29 kB
+Progress (1): 34 kB
+Progress (1): 38 kB
+Progress (1): 41 kB
+Progress (1): 43 kB
+Progress (1): 44 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream-parent/1.4.20/xstream-parent-1.4.20.pom (44 kB at 297 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/github/x-stream/mxparser/1.2.2/mxparser-1.2.2.pom
+Progress (1): 817 B
+Progress (1): 2.9 kB
+Progress (1): 6.3 kB
+Progress (1): 10 kB 
+Progress (1): 15 kB
+Progress (1): 19 kB
+Progress (1): 23 kB
+Progress (1): 24 kB
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/io/github/x-stream/mxparser/1.2.2/mxparser-1.2.2.pom (24 kB at 191 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/xmlpull/xmlpull/1.1.3.1/xmlpull-1.1.3.1.pom
+Progress (1): 386 B
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/xmlpull/xmlpull/1.1.3.1/xmlpull-1.1.3.1.pom (386 B at 4.0 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.13.1/maven-plugin-tools-generators-3.13.1.jar
+Progress (1): 7.7/44 kB
+Progress (1): 12/44 kB 
+Progress (1): 29/44 kB
+Progress (1): 44 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.13.1/maven-plugin-tools-generators-3.13.1.jar (44 kB at 88 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.plexus/0.9.0.M3/org.eclipse.sisu.plexus-0.9.0.M3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/4.0.0/maven-reporting-api-4.0.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.3/plexus-interactivity-api-1.3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.inject/0.9.0.M3/org.eclipse.sisu.inject-0.9.0.M3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.17.2/jsoup-1.17.2.jar
+Progress (1): 7.7/9.8 kB
+Progress (1): 9.8 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/4.0.0/maven-reporting-api-4.0.0.jar (9.8 kB at 55 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.1/plexus-utils-4.0.1.jar
+Progress (1): 0.9/216 kB
+Progress (1): 2.3/216 kB
+Progress (1): 3.6/216 kB
+Progress (1): 5.0/216 kB
+Progress (1): 6.4/216 kB
+Progress (1): 7.7/216 kB
+Progress (1): 9.1/216 kB
+Progress (1): 10/216 kB 
+Progress (1): 12/216 kB
+Progress (1): 13/216 kB
+Progress (1): 15/216 kB
+Progress (1): 16/216 kB
+Progress (1): 17/216 kB
+Progress (1): 19/216 kB
+Progress (1): 20/216 kB
+Progress (1): 21/216 kB
+Progress (1): 23/216 kB
+Progress (1): 24/216 kB
+Progress (1): 25/216 kB
+Progress (2): 25/216 kB | 0.9/10 kB
+Progress (2): 25/216 kB | 2.3/10 kB
+Progress (2): 27/216 kB | 2.3/10 kB
+Progress (2): 28/216 kB | 2.3/10 kB
+Progress (2): 28/216 kB | 3.2/10 kB
+Progress (2): 28/216 kB | 4.5/10 kB
+Progress (2): 28/216 kB | 5.9/10 kB
+Progress (2): 28/216 kB | 7.3/10 kB
+Progress (2): 28/216 kB | 8.7/10 kB
+Progress (2): 28/216 kB | 10/10 kB 
+Progress (2): 28/216 kB | 10 kB   
+                               
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.3/plexus-interactivity-api-1.3.jar (10 kB at 17 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6.1/jdom2-2.0.6.1.jar
+Progress (2): 28/216 kB | 7.7/193 kB
+Progress (2): 28/216 kB | 11/193 kB 
+Progress (2): 30/216 kB | 11/193 kB
+Progress (2): 31/216 kB | 11/193 kB
+Progress (2): 32/216 kB | 11/193 kB
+Progress (2): 34/216 kB | 11/193 kB
+Progress (2): 35/216 kB | 11/193 kB
+Progress (2): 36/216 kB | 11/193 kB
+Progress (2): 38/216 kB | 11/193 kB
+Progress (2): 39/216 kB | 11/193 kB
+Progress (2): 41/216 kB | 11/193 kB
+Progress (2): 42/216 kB | 11/193 kB
+Progress (2): 43/216 kB | 11/193 kB
+Progress (2): 45/216 kB | 11/193 kB
+Progress (2): 46/216 kB | 11/193 kB
+Progress (2): 47/216 kB | 11/193 kB
+Progress (2): 49/216 kB | 11/193 kB
+Progress (2): 50/216 kB | 11/193 kB
+Progress (2): 51/216 kB | 11/193 kB
+Progress (2): 53/216 kB | 11/193 kB
+Progress (2): 54/216 kB | 11/193 kB
+Progress (2): 56/216 kB | 11/193 kB
+Progress (3): 56/216 kB | 11/193 kB | 0.9/328 kB
+Progress (3): 56/216 kB | 11/193 kB | 2.3/328 kB
+Progress (3): 56/216 kB | 11/193 kB | 3.6/328 kB
+Progress (3): 56/216 kB | 11/193 kB | 5.0/328 kB
+Progress (3): 56/216 kB | 11/193 kB | 6.4/328 kB
+Progress (3): 56/216 kB | 11/193 kB | 7.7/328 kB
+Progress (3): 56/216 kB | 11/193 kB | 9.1/328 kB
+Progress (3): 56/216 kB | 11/193 kB | 10/328 kB 
+Progress (3): 56/216 kB | 11/193 kB | 12/328 kB
+Progress (3): 56/216 kB | 11/193 kB | 13/328 kB
+Progress (3): 60/216 kB | 11/193 kB | 13/328 kB
+Progress (4): 60/216 kB | 11/193 kB | 13/328 kB | 1.4/434 kB
+Progress (4): 60/216 kB | 11/193 kB | 13/328 kB | 2.7/434 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 2.7/434 kB | 0.9/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 2.7/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 4.1/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 5.5/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 6.8/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 8.2/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 9.6/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 11/434 kB | 2.3/446 kB 
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 12/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 14/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 15/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 16/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 18/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 19/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 21/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 22/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 23/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 25/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 26/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 27/434 kB | 2.3/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 27/434 kB | 3.6/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 27/434 kB | 5.0/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 27/434 kB | 6.4/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 27/434 kB | 7.7/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 27/434 kB | 9.1/446 kB
+Progress (5): 60/216 kB | 11/193 kB | 13/328 kB | 27/434 kB | 10/446 kB 
+Progress (5): 64/216 kB | 11/193 kB | 13/328 kB | 27/434 kB | 10/446 kB
+Progress (5): 64/216 kB | 11/193 kB | 15/328 kB | 27/434 kB | 10/446 kB
+Progress (5): 64/216 kB | 11/193 kB | 15/328 kB | 27/434 kB | 12/446 kB
+Progress (5): 64/216 kB | 11/193 kB | 15/328 kB | 29/434 kB | 12/446 kB
+Progress (5): 64/216 kB | 11/193 kB | 15/328 kB | 30/434 kB | 12/446 kB
+Progress (5): 64/216 kB | 11/193 kB | 15/328 kB | 31/434 kB | 12/446 kB
+Progress (5): 64/216 kB | 11/193 kB | 15/328 kB | 33/434 kB | 12/446 kB
+Progress (5): 64/216 kB | 11/193 kB | 15/328 kB | 33/434 kB | 13/446 kB
+Progress (5): 64/216 kB | 11/193 kB | 15/328 kB | 33/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 11/193 kB | 16/328 kB | 33/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 11/193 kB | 17/328 kB | 33/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 11/193 kB | 19/328 kB | 33/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 11/193 kB | 20/328 kB | 33/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 28/193 kB | 20/328 kB | 33/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 33/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 34/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 36/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 37/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 38/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 40/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 41/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 42/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 44/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 45/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 46/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 48/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 49/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 51/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 52/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 53/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 55/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 57/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 62/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 66/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 70/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 74/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 78/434 kB | 15/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 78/434 kB | 16/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 78/434 kB | 17/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 78/434 kB | 19/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 78/434 kB | 20/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 78/434 kB | 21/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 78/434 kB | 23/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 78/434 kB | 24/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 78/434 kB | 25/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 78/434 kB | 27/446 kB
+Progress (5): 64/216 kB | 44/193 kB | 20/328 kB | 78/434 kB | 28/446 kB
+Progress (5): 68/216 kB | 44/193 kB | 20/328 kB | 78/434 kB | 28/446 kB
+Progress (5): 73/216 kB | 44/193 kB | 20/328 kB | 78/434 kB | 28/446 kB
+Progress (5): 77/216 kB | 44/193 kB | 20/328 kB | 78/434 kB | 28/446 kB
+Progress (5): 77/216 kB | 44/193 kB | 20/328 kB | 83/434 kB | 28/446 kB
+Progress (5): 77/216 kB | 44/193 kB | 20/328 kB | 87/434 kB | 28/446 kB
+Progress (5): 77/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 28/446 kB
+Progress (5): 77/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 30/446 kB
+Progress (5): 77/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 31/446 kB
+Progress (5): 77/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 32/446 kB
+Progress (5): 77/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 34/446 kB
+Progress (5): 77/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 35/446 kB
+Progress (5): 77/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 36/446 kB
+Progress (5): 77/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 38/446 kB
+Progress (5): 77/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 39/446 kB
+Progress (5): 77/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 41/446 kB
+Progress (5): 77/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 42/446 kB
+Progress (5): 81/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 42/446 kB
+Progress (5): 85/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 42/446 kB
+Progress (5): 89/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 42/446 kB
+Progress (5): 94/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 42/446 kB
+Progress (5): 98/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 42/446 kB
+Progress (5): 98/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 43/446 kB
+Progress (5): 102/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 43/446 kB
+Progress (5): 102/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 45/446 kB
+Progress (5): 102/216 kB | 44/193 kB | 20/328 kB | 91/434 kB | 46/446 kB
+Progress (5): 102/216 kB | 61/193 kB | 20/328 kB | 91/434 kB | 46/446 kB
+Progress (5): 102/216 kB | 77/193 kB | 20/328 kB | 91/434 kB | 46/446 kB
+Progress (5): 102/216 kB | 93/193 kB | 20/328 kB | 91/434 kB | 46/446 kB
+Progress (5): 102/216 kB | 93/193 kB | 20/328 kB | 95/434 kB | 46/446 kB
+Progress (5): 102/216 kB | 97/193 kB | 20/328 kB | 95/434 kB | 46/446 kB
+Progress (5): 102/216 kB | 97/193 kB | 20/328 kB | 100/434 kB | 46/446 kB
+Progress (5): 102/216 kB | 97/193 kB | 20/328 kB | 104/434 kB | 46/446 kB
+Progress (5): 102/216 kB | 97/193 kB | 20/328 kB | 108/434 kB | 46/446 kB
+Progress (5): 102/216 kB | 97/193 kB | 20/328 kB | 112/434 kB | 46/446 kB
+Progress (5): 102/216 kB | 97/193 kB | 20/328 kB | 117/434 kB | 46/446 kB
+Progress (5): 102/216 kB | 97/193 kB | 21/328 kB | 117/434 kB | 46/446 kB
+Progress (5): 102/216 kB | 97/193 kB | 23/328 kB | 117/434 kB | 46/446 kB
+Progress (5): 106/216 kB | 97/193 kB | 23/328 kB | 117/434 kB | 46/446 kB
+Progress (5): 106/216 kB | 97/193 kB | 23/328 kB | 117/434 kB | 47/446 kB
+Progress (5): 106/216 kB | 97/193 kB | 23/328 kB | 117/434 kB | 49/446 kB
+Progress (5): 106/216 kB | 97/193 kB | 23/328 kB | 117/434 kB | 50/446 kB
+Progress (5): 106/216 kB | 97/193 kB | 23/328 kB | 117/434 kB | 51/446 kB
+Progress (5): 106/216 kB | 97/193 kB | 24/328 kB | 117/434 kB | 51/446 kB
+Progress (5): 106/216 kB | 97/193 kB | 26/328 kB | 117/434 kB | 51/446 kB
+Progress (5): 106/216 kB | 97/193 kB | 27/328 kB | 117/434 kB | 51/446 kB
+Progress (5): 106/216 kB | 97/193 kB | 28/328 kB | 117/434 kB | 51/446 kB
+Progress (5): 106/216 kB | 97/193 kB | 30/328 kB | 117/434 kB | 51/446 kB
+Progress (5): 106/216 kB | 97/193 kB | 31/328 kB | 117/434 kB | 51/446 kB
+Progress (5): 106/216 kB | 97/193 kB | 32/328 kB | 117/434 kB | 51/446 kB
+Progress (5): 106/216 kB | 97/193 kB | 34/328 kB | 117/434 kB | 51/446 kB
+Progress (5): 106/216 kB | 97/193 kB | 35/328 kB | 117/434 kB | 51/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 35/328 kB | 117/434 kB | 51/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 35/328 kB | 117/434 kB | 53/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 35/328 kB | 117/434 kB | 54/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 35/328 kB | 117/434 kB | 56/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 35/328 kB | 117/434 kB | 60/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 35/328 kB | 117/434 kB | 64/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 35/328 kB | 117/434 kB | 68/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 35/328 kB | 117/434 kB | 73/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 36/328 kB | 117/434 kB | 73/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 38/328 kB | 117/434 kB | 73/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 39/328 kB | 117/434 kB | 73/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 41/328 kB | 117/434 kB | 73/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 42/328 kB | 117/434 kB | 73/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 43/328 kB | 117/434 kB | 73/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 48/328 kB | 117/434 kB | 73/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 48/328 kB | 121/434 kB | 73/446 kB
+Progress (5): 106/216 kB | 113/193 kB | 48/328 kB | 125/434 kB | 73/446 kB
+Progress (5): 111/216 kB | 113/193 kB | 48/328 kB | 125/434 kB | 73/446 kB
+Progress (5): 115/216 kB | 113/193 kB | 48/328 kB | 125/434 kB | 73/446 kB
+Progress (5): 119/216 kB | 113/193 kB | 48/328 kB | 125/434 kB | 73/446 kB
+Progress (5): 123/216 kB | 113/193 kB | 48/328 kB | 125/434 kB | 73/446 kB
+Progress (5): 127/216 kB | 113/193 kB | 48/328 kB | 125/434 kB | 73/446 kB
+Progress (5): 127/216 kB | 113/193 kB | 48/328 kB | 129/434 kB | 73/446 kB
+Progress (5): 127/216 kB | 113/193 kB | 48/328 kB | 129/434 kB | 77/446 kB
+Progress (5): 127/216 kB | 113/193 kB | 48/328 kB | 129/434 kB | 81/446 kB
+Progress (5): 127/216 kB | 113/193 kB | 48/328 kB | 129/434 kB | 85/446 kB
+Progress (5): 127/216 kB | 113/193 kB | 48/328 kB | 129/434 kB | 89/446 kB
+Progress (5): 132/216 kB | 113/193 kB | 48/328 kB | 129/434 kB | 89/446 kB
+Progress (5): 136/216 kB | 113/193 kB | 48/328 kB | 129/434 kB | 89/446 kB
+Progress (5): 140/216 kB | 113/193 kB | 48/328 kB | 129/434 kB | 89/446 kB
+Progress (5): 144/216 kB | 113/193 kB | 48/328 kB | 129/434 kB | 89/446 kB
+Progress (5): 149/216 kB | 113/193 kB | 48/328 kB | 129/434 kB | 89/446 kB
+Progress (5): 153/216 kB | 113/193 kB | 48/328 kB | 129/434 kB | 89/446 kB
+Progress (5): 155/216 kB | 113/193 kB | 48/328 kB | 129/434 kB | 89/446 kB
+Progress (5): 159/216 kB | 113/193 kB | 48/328 kB | 129/434 kB | 89/446 kB
+Progress (5): 164/216 kB | 113/193 kB | 48/328 kB | 129/434 kB | 89/446 kB
+Progress (5): 168/216 kB | 113/193 kB | 48/328 kB | 129/434 kB | 89/446 kB
+Progress (5): 168/216 kB | 113/193 kB | 52/328 kB | 129/434 kB | 89/446 kB
+Progress (5): 168/216 kB | 113/193 kB | 56/328 kB | 129/434 kB | 89/446 kB
+Progress (5): 168/216 kB | 113/193 kB | 60/328 kB | 129/434 kB | 89/446 kB
+Progress (5): 168/216 kB | 113/193 kB | 64/328 kB | 129/434 kB | 89/446 kB
+Progress (5): 168/216 kB | 113/193 kB | 64/328 kB | 129/434 kB | 94/446 kB
+Progress (5): 168/216 kB | 113/193 kB | 69/328 kB | 129/434 kB | 94/446 kB
+Progress (5): 168/216 kB | 113/193 kB | 73/328 kB | 129/434 kB | 94/446 kB
+Progress (5): 168/216 kB | 113/193 kB | 77/328 kB | 129/434 kB | 94/446 kB
+Progress (5): 168/216 kB | 113/193 kB | 77/328 kB | 133/434 kB | 94/446 kB
+Progress (5): 168/216 kB | 113/193 kB | 77/328 kB | 138/434 kB | 94/446 kB
+Progress (5): 168/216 kB | 130/193 kB | 77/328 kB | 138/434 kB | 94/446 kB
+Progress (5): 168/216 kB | 146/193 kB | 77/328 kB | 138/434 kB | 94/446 kB
+Progress (5): 168/216 kB | 146/193 kB | 77/328 kB | 138/434 kB | 98/446 kB
+Progress (5): 168/216 kB | 146/193 kB | 77/328 kB | 142/434 kB | 98/446 kB
+Progress (5): 168/216 kB | 146/193 kB | 77/328 kB | 142/434 kB | 102/446 kB
+Progress (5): 168/216 kB | 146/193 kB | 77/328 kB | 146/434 kB | 102/446 kB
+Progress (5): 172/216 kB | 146/193 kB | 77/328 kB | 146/434 kB | 102/446 kB
+Progress (5): 176/216 kB | 146/193 kB | 77/328 kB | 146/434 kB | 102/446 kB
+Progress (5): 181/216 kB | 146/193 kB | 77/328 kB | 146/434 kB | 102/446 kB
+Progress (5): 185/216 kB | 146/193 kB | 77/328 kB | 146/434 kB | 102/446 kB
+Progress (5): 185/216 kB | 146/193 kB | 81/328 kB | 146/434 kB | 102/446 kB
+Progress (5): 185/216 kB | 146/193 kB | 81/328 kB | 146/434 kB | 106/446 kB
+Progress (5): 185/216 kB | 146/193 kB | 81/328 kB | 150/434 kB | 106/446 kB
+Progress (5): 185/216 kB | 146/193 kB | 81/328 kB | 155/434 kB | 106/446 kB
+Progress (5): 185/216 kB | 146/193 kB | 86/328 kB | 155/434 kB | 106/446 kB
+Progress (5): 189/216 kB | 146/193 kB | 86/328 kB | 155/434 kB | 106/446 kB
+Progress (5): 193/216 kB | 146/193 kB | 86/328 kB | 155/434 kB | 106/446 kB
+Progress (5): 193/216 kB | 146/193 kB | 90/328 kB | 155/434 kB | 106/446 kB
+Progress (5): 193/216 kB | 146/193 kB | 90/328 kB | 155/434 kB | 111/446 kB
+Progress (5): 193/216 kB | 146/193 kB | 94/328 kB | 155/434 kB | 111/446 kB
+Progress (5): 193/216 kB | 146/193 kB | 98/328 kB | 155/434 kB | 111/446 kB
+Progress (5): 193/216 kB | 146/193 kB | 98/328 kB | 159/434 kB | 111/446 kB
+Progress (5): 193/216 kB | 146/193 kB | 103/328 kB | 159/434 kB | 111/446 kB
+Progress (5): 193/216 kB | 146/193 kB | 103/328 kB | 163/434 kB | 111/446 kB
+Progress (5): 193/216 kB | 146/193 kB | 103/328 kB | 163/434 kB | 115/446 kB
+Progress (5): 193/216 kB | 146/193 kB | 107/328 kB | 163/434 kB | 115/446 kB
+Progress (5): 193/216 kB | 163/193 kB | 107/328 kB | 163/434 kB | 115/446 kB
+Progress (5): 193/216 kB | 163/193 kB | 107/328 kB | 167/434 kB | 115/446 kB
+Progress (5): 193/216 kB | 163/193 kB | 107/328 kB | 167/434 kB | 119/446 kB
+Progress (5): 193/216 kB | 163/193 kB | 107/328 kB | 167/434 kB | 123/446 kB
+Progress (5): 193/216 kB | 163/193 kB | 111/328 kB | 167/434 kB | 123/446 kB
+Progress (5): 193/216 kB | 163/193 kB | 115/328 kB | 167/434 kB | 123/446 kB
+Progress (5): 193/216 kB | 163/193 kB | 119/328 kB | 167/434 kB | 123/446 kB
+Progress (5): 193/216 kB | 163/193 kB | 124/328 kB | 167/434 kB | 123/446 kB
+Progress (5): 193/216 kB | 179/193 kB | 124/328 kB | 167/434 kB | 123/446 kB
+Progress (5): 193/216 kB | 179/193 kB | 124/328 kB | 172/434 kB | 123/446 kB
+Progress (5): 193/216 kB | 179/193 kB | 124/328 kB | 176/434 kB | 123/446 kB
+Progress (5): 193/216 kB | 179/193 kB | 124/328 kB | 180/434 kB | 123/446 kB
+Progress (5): 193/216 kB | 179/193 kB | 124/328 kB | 184/434 kB | 123/446 kB
+Progress (5): 193/216 kB | 179/193 kB | 124/328 kB | 188/434 kB | 123/446 kB
+Progress (5): 197/216 kB | 179/193 kB | 124/328 kB | 188/434 kB | 123/446 kB
+Progress (5): 202/216 kB | 179/193 kB | 124/328 kB | 188/434 kB | 123/446 kB
+Progress (5): 206/216 kB | 179/193 kB | 124/328 kB | 188/434 kB | 123/446 kB
+Progress (5): 210/216 kB | 179/193 kB | 124/328 kB | 188/434 kB | 123/446 kB
+Progress (5): 210/216 kB | 179/193 kB | 124/328 kB | 193/434 kB | 123/446 kB
+Progress (5): 210/216 kB | 193 kB | 124/328 kB | 193/434 kB | 123/446 kB    
+                                                                        
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.1/plexus-utils-4.0.1.jar (193 kB at 12 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.jar
+Progress (4): 210/216 kB | 124/328 kB | 197/434 kB | 123/446 kB
+Progress (4): 210/216 kB | 124/328 kB | 201/434 kB | 123/446 kB
+Progress (4): 210/216 kB | 124/328 kB | 201/434 kB | 127/446 kB
+Progress (4): 210/216 kB | 124/328 kB | 201/434 kB | 132/446 kB
+Progress (4): 210/216 kB | 124/328 kB | 201/434 kB | 136/446 kB
+Progress (4): 210/216 kB | 128/328 kB | 201/434 kB | 136/446 kB
+Progress (4): 210/216 kB | 131/328 kB | 201/434 kB | 136/446 kB
+Progress (4): 210/216 kB | 135/328 kB | 201/434 kB | 136/446 kB
+Progress (4): 210/216 kB | 135/328 kB | 201/434 kB | 140/446 kB
+Progress (4): 210/216 kB | 135/328 kB | 201/434 kB | 144/446 kB
+Progress (4): 210/216 kB | 135/328 kB | 201/434 kB | 149/446 kB
+Progress (4): 210/216 kB | 135/328 kB | 201/434 kB | 153/446 kB
+Progress (4): 210/216 kB | 135/328 kB | 201/434 kB | 155/446 kB
+Progress (4): 210/216 kB | 135/328 kB | 201/434 kB | 159/446 kB
+Progress (4): 210/216 kB | 139/328 kB | 201/434 kB | 159/446 kB
+Progress (4): 210/216 kB | 143/328 kB | 201/434 kB | 159/446 kB
+Progress (4): 210/216 kB | 147/328 kB | 201/434 kB | 159/446 kB
+Progress (4): 210/216 kB | 152/328 kB | 201/434 kB | 159/446 kB
+Progress (4): 210/216 kB | 156/328 kB | 201/434 kB | 159/446 kB
+Progress (4): 210/216 kB | 160/328 kB | 201/434 kB | 159/446 kB
+Progress (4): 214/216 kB | 160/328 kB | 201/434 kB | 159/446 kB
+Progress (4): 216 kB | 160/328 kB | 201/434 kB | 159/446 kB    
+                                                           
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.plexus/0.9.0.M3/org.eclipse.sisu.plexus-0.9.0.M3.jar (216 kB at 13 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/github/x-stream/mxparser/1.2.2/mxparser-1.2.2.jar
+Progress (3): 160/328 kB | 201/434 kB | 164/446 kB
+Progress (3): 160/328 kB | 201/434 kB | 168/446 kB
+Progress (3): 160/328 kB | 201/434 kB | 172/446 kB
+Progress (3): 160/328 kB | 201/434 kB | 176/446 kB
+Progress (4): 160/328 kB | 201/434 kB | 176/446 kB | 3.1/30 kB
+Progress (4): 160/328 kB | 201/434 kB | 181/446 kB | 3.1/30 kB
+Progress (5): 160/328 kB | 201/434 kB | 181/446 kB | 3.1/30 kB | 7.7/645 kB
+Progress (5): 160/328 kB | 201/434 kB | 181/446 kB | 3.1/30 kB | 15/645 kB 
+Progress (5): 164/328 kB | 201/434 kB | 181/446 kB | 3.1/30 kB | 15/645 kB
+Progress (5): 169/328 kB | 201/434 kB | 181/446 kB | 3.1/30 kB | 15/645 kB
+Progress (5): 173/328 kB | 201/434 kB | 181/446 kB | 3.1/30 kB | 15/645 kB
+Progress (5): 177/328 kB | 201/434 kB | 181/446 kB | 3.1/30 kB | 15/645 kB
+Progress (5): 181/328 kB | 201/434 kB | 181/446 kB | 3.1/30 kB | 15/645 kB
+Progress (5): 181/328 kB | 201/434 kB | 185/446 kB | 3.1/30 kB | 15/645 kB
+Progress (5): 186/328 kB | 201/434 kB | 185/446 kB | 3.1/30 kB | 15/645 kB
+Progress (5): 186/328 kB | 205/434 kB | 185/446 kB | 3.1/30 kB | 15/645 kB
+Progress (5): 186/328 kB | 210/434 kB | 185/446 kB | 3.1/30 kB | 15/645 kB
+Progress (5): 186/328 kB | 214/434 kB | 185/446 kB | 3.1/30 kB | 15/645 kB
+Progress (5): 186/328 kB | 218/434 kB | 185/446 kB | 3.1/30 kB | 15/645 kB
+Progress (5): 186/328 kB | 222/434 kB | 185/446 kB | 3.1/30 kB | 15/645 kB
+Progress (5): 186/328 kB | 222/434 kB | 189/446 kB | 3.1/30 kB | 15/645 kB
+Progress (5): 186/328 kB | 222/434 kB | 189/446 kB | 20/30 kB | 15/645 kB 
+Progress (5): 186/328 kB | 222/434 kB | 193/446 kB | 20/30 kB | 15/645 kB
+Progress (5): 186/328 kB | 239/434 kB | 193/446 kB | 20/30 kB | 15/645 kB
+Progress (5): 186/328 kB | 239/434 kB | 193/446 kB | 20/30 kB | 32/645 kB
+Progress (5): 186/328 kB | 255/434 kB | 193/446 kB | 20/30 kB | 32/645 kB
+Progress (5): 190/328 kB | 255/434 kB | 193/446 kB | 20/30 kB | 32/645 kB
+Progress (5): 194/328 kB | 255/434 kB | 193/446 kB | 20/30 kB | 32/645 kB
+Progress (5): 194/328 kB | 255/434 kB | 193/446 kB | 30 kB | 32/645 kB   
+                                                                      
+Downloaded from central: https://repo.maven.apache.org/maven2/io/github/x-stream/mxparser/1.2.2/mxparser-1.2.2.jar (30 kB at 1.5 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/xmlpull/xmlpull/1.1.3.1/xmlpull-1.1.3.1.jar
+Progress (4): 198/328 kB | 255/434 kB | 193/446 kB | 32/645 kB
+Progress (4): 202/328 kB | 255/434 kB | 193/446 kB | 32/645 kB
+Progress (4): 207/328 kB | 255/434 kB | 193/446 kB | 32/645 kB
+Progress (4): 211/328 kB | 255/434 kB | 193/446 kB | 32/645 kB
+Progress (4): 211/328 kB | 255/434 kB | 197/446 kB | 32/645 kB
+Progress (4): 211/328 kB | 255/434 kB | 202/446 kB | 32/645 kB
+Progress (4): 211/328 kB | 255/434 kB | 206/446 kB | 32/645 kB
+Progress (4): 211/328 kB | 255/434 kB | 210/446 kB | 32/645 kB
+Progress (4): 211/328 kB | 255/434 kB | 214/446 kB | 32/645 kB
+Progress (4): 211/328 kB | 255/434 kB | 219/446 kB | 32/645 kB
+Progress (4): 211/328 kB | 255/434 kB | 219/446 kB | 48/645 kB
+Progress (4): 211/328 kB | 271/434 kB | 219/446 kB | 48/645 kB
+Progress (4): 211/328 kB | 271/434 kB | 223/446 kB | 48/645 kB
+Progress (4): 211/328 kB | 288/434 kB | 223/446 kB | 48/645 kB
+Progress (4): 227/328 kB | 288/434 kB | 223/446 kB | 48/645 kB
+Progress (5): 227/328 kB | 288/434 kB | 223/446 kB | 48/645 kB | 7.2 kB
+                                                                       
+Downloaded from central: https://repo.maven.apache.org/maven2/xmlpull/xmlpull/1.1.3.1/xmlpull-1.1.3.1.jar (7.2 kB at 346 B/s)
+Progress (4): 227/328 kB | 288/434 kB | 223/446 kB | 65/645 kB
+Progress (4): 227/328 kB | 288/434 kB | 239/446 kB | 65/645 kB
+Progress (4): 227/328 kB | 304/434 kB | 239/446 kB | 65/645 kB
+Progress (4): 244/328 kB | 304/434 kB | 239/446 kB | 65/645 kB
+Progress (4): 244/328 kB | 319/434 kB | 239/446 kB | 65/645 kB
+Progress (4): 244/328 kB | 319/434 kB | 239/446 kB | 81/645 kB
+Progress (4): 244/328 kB | 319/434 kB | 256/446 kB | 81/645 kB
+Progress (4): 260/328 kB | 319/434 kB | 256/446 kB | 81/645 kB
+Progress (4): 262/328 kB | 319/434 kB | 256/446 kB | 81/645 kB
+Progress (4): 262/328 kB | 336/434 kB | 256/446 kB | 81/645 kB
+Progress (4): 262/328 kB | 336/434 kB | 272/446 kB | 81/645 kB
+Progress (4): 262/328 kB | 336/434 kB | 272/446 kB | 97/645 kB
+Progress (4): 262/328 kB | 352/434 kB | 272/446 kB | 97/645 kB
+Progress (4): 278/328 kB | 352/434 kB | 272/446 kB | 97/645 kB
+Progress (4): 278/328 kB | 369/434 kB | 272/446 kB | 97/645 kB
+Progress (4): 278/328 kB | 369/434 kB | 272/446 kB | 114/645 kB
+Progress (4): 294/328 kB | 369/434 kB | 272/446 kB | 114/645 kB
+Progress (4): 294/328 kB | 369/434 kB | 286/446 kB | 114/645 kB
+Progress (4): 294/328 kB | 385/434 kB | 286/446 kB | 114/645 kB
+Progress (4): 311/328 kB | 385/434 kB | 286/446 kB | 114/645 kB
+Progress (4): 311/328 kB | 385/434 kB | 286/446 kB | 130/645 kB
+Progress (4): 311/328 kB | 401/434 kB | 286/446 kB | 130/645 kB
+Progress (4): 311/328 kB | 401/434 kB | 303/446 kB | 130/645 kB
+Progress (4): 311/328 kB | 401/434 kB | 319/446 kB | 130/645 kB
+Progress (4): 311/328 kB | 418/434 kB | 319/446 kB | 130/645 kB
+Progress (4): 327/328 kB | 418/434 kB | 319/446 kB | 130/645 kB
+Progress (4): 328 kB | 418/434 kB | 319/446 kB | 130/645 kB    
+                                                           
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6.1/jdom2-2.0.6.1.jar (328 kB at 13 kB/s)
+Progress (3): 418/434 kB | 319/446 kB | 147/645 kB
+Progress (3): 434 kB | 319/446 kB | 147/645 kB    
+                                              
+Downloaded from central: https://repo.maven.apache.org/maven2/org/eclipse/sisu/org.eclipse.sisu.inject/0.9.0.M3/org.eclipse.sisu.inject-0.9.0.M3.jar (434 kB at 17 kB/s)
+Progress (2): 335/446 kB | 147/645 kB
+Progress (2): 335/446 kB | 163/645 kB
+Progress (2): 352/446 kB | 163/645 kB
+Progress (2): 355/446 kB | 163/645 kB
+Progress (2): 355/446 kB | 179/645 kB
+Progress (2): 372/446 kB | 179/645 kB
+Progress (2): 388/446 kB | 179/645 kB
+Progress (2): 388/446 kB | 196/645 kB
+Progress (2): 405/446 kB | 196/645 kB
+Progress (2): 405/446 kB | 212/645 kB
+Progress (2): 421/446 kB | 212/645 kB
+Progress (2): 437/446 kB | 212/645 kB
+Progress (2): 446 kB | 212/645 kB    
+                                 
+Downloaded from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.17.2/jsoup-1.17.2.jar (446 kB at 16 kB/s)
+Progress (1): 228/645 kB
+Progress (1): 245/645 kB
+Progress (1): 261/645 kB
+Progress (1): 278/645 kB
+Progress (1): 294/645 kB
+Progress (1): 310/645 kB
+Progress (1): 327/645 kB
+Progress (1): 343/645 kB
+Progress (1): 360/645 kB
+Progress (1): 376/645 kB
+Progress (1): 392/645 kB
+Progress (1): 409/645 kB
+Progress (1): 425/645 kB
+Progress (1): 441/645 kB
+Progress (1): 458/645 kB
+Progress (1): 474/645 kB
+Progress (1): 491/645 kB
+Progress (1): 507/645 kB
+Progress (1): 523/645 kB
+Progress (1): 540/645 kB
+Progress (1): 556/645 kB
+Progress (1): 573/645 kB
+Progress (1): 589/645 kB
+Progress (1): 605/645 kB
+Progress (1): 622/645 kB
+Progress (1): 638/645 kB
+Progress (1): 645 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.jar (645 kB at 20 kB/s)
+[INFO] 
+Effective POMs, after inheritance, interpolation, and profiles are applied:
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ====================================================================== -->
+<!--                                                                        -->
+<!-- Generated by Maven Help Plugin                                         -->
+<!-- See: https://maven.apache.org/plugins/maven-help-plugin/               -->
+<!--                                                                        -->
+<!-- ====================================================================== -->
+<!-- ====================================================================== -->
+<!--                                                                        -->
+<!-- Effective POM for project                                              -->
+<!-- 'com.hospital:HospitalManagementSystem:jar:0.0.1-SNAPSHOT'             -->
+<!--                                                                        -->
+<!-- ====================================================================== -->
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-parent</artifactId>
+    <version>4.1.0</version>
+    <relativePath />
+  </parent>
+  <groupId>com.hospital</groupId>
+  <artifactId>HospitalManagementSystem</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  <name />
+  <description />
+  <url />
+  <licenses>
+    <license />
+  </licenses>
+  <developers>
+    <developer />
+  </developers>
+  <scm>
+    <connection />
+    <developerConnection />
+    <tag />
+    <url />
+  </scm>
+  <issueManagement />
+  <properties>
+    <activemq.version>6.2.6</activemq.version>
+    <angus-mail.version>2.0.5</angus-mail.version>
+    <artemis.version>2.53.0</artemis.version>
+    <aspectj.version>1.9.25.1</aspectj.version>
+    <assertj.version>3.27.7</assertj.version>
+    <awaitility.version>4.3.0</awaitility.version>
+    <brave.version>6.3.1</brave.version>
+    <build-helper-maven-plugin.version>3.6.1</build-helper-maven-plugin.version>
+    <byte-buddy.version>1.18.10</byte-buddy.version>
+    <cache2k.version>2.6.1.Final</cache2k.version>
+    <caffeine.version>3.2.4</caffeine.version>
+    <cassandra-driver.version>4.19.3</cassandra-driver.version>
+    <classmate.version>1.7.3</classmate.version>
+    <commons-codec.version>1.21.0</commons-codec.version>
+    <commons-dbcp2.version>2.14.0</commons-dbcp2.version>
+    <commons-lang3.version>3.20.0</commons-lang3.version>
+    <commons-logging.version>1.3.6</commons-logging.version>
+    <commons-pool.version>1.6</commons-pool.version>
+    <commons-pool2.version>2.13.1</commons-pool2.version>
+    <couchbase-client.version>3.11.3</couchbase-client.version>
+    <crac.version>1.5.0</crac.version>
+    <cyclonedx-maven-plugin.version>2.9.1</cyclonedx-maven-plugin.version>
+    <db2-jdbc.version>12.1.4.0</db2-jdbc.version>
+    <dependency-management-plugin.version>1.1.7</dependency-management-plugin.version>
+    <derby.version>10.16.1.1</derby.version>
+    <ehcache3.version>3.12.0</ehcache3.version>
+    <elasticsearch-client.version>9.4.2</elasticsearch-client.version>
+    <flyway.version>12.4.0</flyway.version>
+    <freemarker.version>2.3.34</freemarker.version>
+    <git-commit-id-maven-plugin.version>9.2.0</git-commit-id-maven-plugin.version>
+    <glassfish-jaxb.version>4.0.9</glassfish-jaxb.version>
+    <glassfish-jstl.version>3.0.1</glassfish-jstl.version>
+    <graphql-java.version>25.0</graphql-java.version>
+    <groovy.version>5.0.6</groovy.version>
+    <grpc-java.version>1.80.0</grpc-java.version>
+    <grpc-kotlin.version>1.5.0</grpc-kotlin.version>
+    <gson.version>2.13.2</gson.version>
+    <h2.version>2.4.240</h2.version>
+    <hamcrest.version>3.0</hamcrest.version>
+    <hazelcast.version>5.5.0</hazelcast.version>
+    <hibernate-validator.version>9.1.0.Final</hibernate-validator.version>
+    <hibernate.version>7.4.1.Final</hibernate.version>
+    <hikaricp.version>7.0.2</hikaricp.version>
+    <hsqldb.version>2.7.3</hsqldb.version>
+    <htmlunit.version>4.21.0</htmlunit.version>
+    <httpasyncclient.version>4.1.5</httpasyncclient.version>
+    <httpclient5.version>5.6.1</httpclient5.version>
+    <httpcore.version>4.4.16</httpcore.version>
+    <httpcore5.version>5.4.2</httpcore5.version>
+    <infinispan.version>16.1.4</infinispan.version>
+    <influxdb-java.version>2.25</influxdb-java.version>
+    <jackson-2-bom.version>2.21.4</jackson-2-bom.version>
+    <jackson-bom.version>3.1.4</jackson-bom.version>
+    <jakarta-activation.version>2.1.4</jakarta-activation.version>
+    <jakarta-annotation.version>3.0.0</jakarta-annotation.version>
+    <jakarta-inject.version>2.0.1</jakarta-inject.version>
+    <jakarta-jms.version>3.1.0</jakarta-jms.version>
+    <jakarta-json-bind.version>3.0.2</jakarta-json-bind.version>
+    <jakarta-json.version>2.1.3</jakarta-json.version>
+    <jakarta-mail.version>2.1.5</jakarta-mail.version>
+    <jakarta-management.version>1.1.4</jakarta-management.version>
+    <jakarta-persistence.version>3.2.0</jakarta-persistence.version>
+    <jakarta-servlet-jsp-jstl.version>3.0.2</jakarta-servlet-jsp-jstl.version>
+    <jakarta-servlet.version>6.1.0</jakarta-servlet.version>
+    <jakarta-transaction.version>2.0.1</jakarta-transaction.version>
+    <jakarta-validation.version>3.1.1</jakarta-validation.version>
+    <jakarta-websocket.version>2.2.0</jakarta-websocket.version>
+    <jakarta-ws-rs.version>4.0.0</jakarta-ws-rs.version>
+    <jakarta-xml-bind.version>4.0.5</jakarta-xml-bind.version>
+    <jakarta-xml-soap.version>3.0.2</jakarta-xml-soap.version>
+    <jakarta-xml-ws.version>4.0.3</jakarta-xml-ws.version>
+    <janino.version>3.1.12</janino.version>
+    <java.version>25</java.version>
+    <javax-cache.version>1.1.1</javax-cache.version>
+    <javax-money.version>1.1</javax-money.version>
+    <jaxen.version>2.0.6</jaxen.version>
+    <jaybird.version>6.0.5</jaybird.version>
+    <jboss-logging.version>3.6.3.Final</jboss-logging.version>
+    <jdom2.version>2.0.6.1</jdom2.version>
+    <jedis.version>7.4.1</jedis.version>
+    <jersey.version>4.0.2</jersey.version>
+    <jetty-reactive-httpclient.version>4.1.5</jetty-reactive-httpclient.version>
+    <jetty.version>12.1.10</jetty.version>
+    <jmustache.version>1.16</jmustache.version>
+    <jooq.version>3.21.5</jooq.version>
+    <json-path.version>2.10.0</json-path.version>
+    <json-smart.version>2.6.0</json-smart.version>
+    <jsonassert.version>1.5.3</jsonassert.version>
+    <jspecify.version>1.0.0</jspecify.version>
+    <jtds.version>1.3.1</jtds.version>
+    <junit-jupiter.version>6.0.3</junit-jupiter.version>
+    <junit.version>4.13.2</junit.version>
+    <kafka.version>4.2.1</kafka.version>
+    <kotlin-coroutines.version>1.10.2</kotlin-coroutines.version>
+    <kotlin-serialization.version>1.11.0</kotlin-serialization.version>
+    <kotlin.version>2.3.21</kotlin.version>
+    <lettuce.version>7.5.2.RELEASE</lettuce.version>
+    <liquibase.version>5.0.3</liquibase.version>
+    <log4j2.version>2.25.4</log4j2.version>
+    <logback.version>1.5.34</logback.version>
+    <lombok.version>1.18.46</lombok.version>
+    <mariadb.version>3.5.8</mariadb.version>
+    <maven-antrun-plugin.version>3.2.0</maven-antrun-plugin.version>
+    <maven-assembly-plugin.version>3.8.0</maven-assembly-plugin.version>
+    <maven-clean-plugin.version>3.5.0</maven-clean-plugin.version>
+    <maven-compiler-plugin.version>3.15.0</maven-compiler-plugin.version>
+    <maven-dependency-plugin.version>3.10.0</maven-dependency-plugin.version>
+    <maven-deploy-plugin.version>3.1.4</maven-deploy-plugin.version>
+    <maven-enforcer-plugin.version>3.6.3</maven-enforcer-plugin.version>
+    <maven-failsafe-plugin.version>3.5.6</maven-failsafe-plugin.version>
+    <maven-help-plugin.version>3.5.1</maven-help-plugin.version>
+    <maven-install-plugin.version>3.1.4</maven-install-plugin.version>
+    <maven-invoker-plugin.version>3.9.1</maven-invoker-plugin.version>
+    <maven-jar-plugin.version>3.5.0</maven-jar-plugin.version>
+    <maven-javadoc-plugin.version>3.12.0</maven-javadoc-plugin.version>
+    <maven-resources-plugin.version>3.5.0</maven-resources-plugin.version>
+    <maven-shade-plugin.version>3.6.2</maven-shade-plugin.version>
+    <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
+    <maven-surefire-plugin.version>3.5.6</maven-surefire-plugin.version>
+    <maven-war-plugin.version>3.5.1</maven-war-plugin.version>
+    <maven.compiler.release>25</maven.compiler.release>
+    <micrometer-tracing.version>1.7.0</micrometer-tracing.version>
+    <micrometer.version>1.17.0</micrometer.version>
+    <mockito.version>5.23.0</mockito.version>
+    <mongodb.version>5.8.0</mongodb.version>
+    <mssql-jdbc.version>13.4.0.jre11</mssql-jdbc.version>
+    <mysql.version>9.7.0</mysql.version>
+    <native-build-tools-plugin.version>1.1.1</native-build-tools-plugin.version>
+    <nekohtml.version>1.9.22</nekohtml.version>
+    <neo4j-java-driver.version>6.1.0</neo4j-java-driver.version>
+    <netty.version>4.2.15.Final</netty.version>
+    <opentelemetry.version>1.62.0</opentelemetry.version>
+    <oracle-database.version>23.26.2.0.0</oracle-database.version>
+    <oracle-r2dbc.version>1.3.0</oracle-r2dbc.version>
+    <pooled-jms.version>3.2.2</pooled-jms.version>
+    <postgresql.version>42.7.11</postgresql.version>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    <prometheus-client.version>1.5.1</prometheus-client.version>
+    <prometheus-simpleclient.version>0.16.0</prometheus-simpleclient.version>
+    <protobuf-common-protos.version>2.70.0</protobuf-common-protos.version>
+    <protobuf-java.version>4.34.2</protobuf-java.version>
+    <protobuf-maven-plugin.version>5.1.4</protobuf-maven-plugin.version>
+    <pulsar.version>4.2.2</pulsar.version>
+    <qpid-protonj2.version>1.1.0</qpid-protonj2.version>
+    <quartz.version>2.5.2</quartz.version>
+    <querydsl.version>5.1.0</querydsl.version>
+    <r2dbc-h2.version>1.1.0.RELEASE</r2dbc-h2.version>
+    <r2dbc-mariadb.version>1.4.0</r2dbc-mariadb.version>
+    <r2dbc-mssql.version>1.0.4.RELEASE</r2dbc-mssql.version>
+    <r2dbc-mysql.version>1.4.2</r2dbc-mysql.version>
+    <r2dbc-pool.version>1.0.2.RELEASE</r2dbc-pool.version>
+    <r2dbc-postgresql.version>1.1.1.RELEASE</r2dbc-postgresql.version>
+    <r2dbc-proxy.version>1.1.6.RELEASE</r2dbc-proxy.version>
+    <r2dbc-spi.version>1.0.0.RELEASE</r2dbc-spi.version>
+    <rabbit-amqp-client.version>5.30.0</rabbit-amqp-client.version>
+    <rabbit-stream-client.version>1.6.0</rabbit-stream-client.version>
+    <reactive-streams.version>1.0.4</reactive-streams.version>
+    <reactor-bom.version>2025.0.6</reactor-bom.version>
+    <resource.delimiter>@</resource.delimiter>
+    <rsocket.version>1.1.5</rsocket.version>
+    <rxjava3.version>3.1.12</rxjava3.version>
+    <saaj-impl.version>3.0.6</saaj-impl.version>
+    <selenium-htmlunit.version>4.43.0</selenium-htmlunit.version>
+    <selenium.version>4.43.0</selenium.version>
+    <sendgrid.version>4.10.3</sendgrid.version>
+    <slf4j.version>2.0.18</slf4j.version>
+    <snakeyaml.version>2.6</snakeyaml.version>
+    <spring-amqp.version>4.1.0</spring-amqp.version>
+    <spring-batch.version>6.0.4</spring-batch.version>
+    <spring-boot.run.main-class>${start-class}</spring-boot.run.main-class>
+    <spring-data-bom.version>2026.0.0</spring-data-bom.version>
+    <spring-framework.version>7.0.8</spring-framework.version>
+    <spring-graphql.version>2.0.4</spring-graphql.version>
+    <spring-grpc.version>1.1.0</spring-grpc.version>
+    <spring-hateoas.version>3.1.1</spring-hateoas.version>
+    <spring-integration.version>7.1.0</spring-integration.version>
+    <spring-kafka.version>4.1.0</spring-kafka.version>
+    <spring-ldap.version>4.1.0</spring-ldap.version>
+    <spring-pulsar.version>2.0.6</spring-pulsar.version>
+    <spring-restdocs.version>4.0.1</spring-restdocs.version>
+    <spring-security.version>7.1.0</spring-security.version>
+    <spring-session.version>4.1.0</spring-session.version>
+    <spring-ws.version>5.0.2</spring-ws.version>
+    <sqlite-jdbc.version>3.53.2.0</sqlite-jdbc.version>
+    <testcontainers-redis-module.version>2.2.4</testcontainers-redis-module.version>
+    <testcontainers.version>2.0.5</testcontainers.version>
+    <thymeleaf-extras-data-attribute.version>2.0.1</thymeleaf-extras-data-attribute.version>
+    <thymeleaf-extras-springsecurity.version>3.1.5.RELEASE</thymeleaf-extras-springsecurity.version>
+    <thymeleaf-layout-dialect.version>4.0.1</thymeleaf-layout-dialect.version>
+    <thymeleaf.version>3.1.5.RELEASE</thymeleaf.version>
+    <tomcat.version>11.0.22</tomcat.version>
+    <unboundid-ldapsdk.version>7.0.4</unboundid-ldapsdk.version>
+    <versions-maven-plugin.version>2.21.0</versions-maven-plugin.version>
+    <vibur.version>26.0</vibur.version>
+    <webjars-locator-core.version>0.59</webjars-locator-core.version>
+    <webjars-locator-lite.version>1.1.3</webjars-locator-lite.version>
+    <wsdl4j.version>1.6.3</wsdl4j.version>
+    <xml-maven-plugin.version>1.2.1</xml-maven-plugin.version>
+    <xmlunit2.version>2.11.0</xmlunit2.version>
+    <yasson.version>3.0.4</yasson.version>
+    <zipkin-reporter.version>3.5.3</zipkin-reporter.version>
+  </properties>
+  <dependencyManagement>
+    <dependencies>
+      <dependency>
+        <groupId>org.apache.activemq</groupId>
+        <artifactId>activemq-console</artifactId>
+        <version>6.2.6</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.activemq</groupId>
+        <artifactId>activemq-spring</artifactId>
+        <version>6.2.6</version>
+      </dependency>
+      <dependency>
+        <groupId>org.eclipse.angus</groupId>
+        <artifactId>angus-core</artifactId>
+        <version>2.0.5</version>
+      </dependency>
+      <dependency>
+        <groupId>org.eclipse.angus</groupId>
+        <artifactId>angus-mail</artifactId>
+        <version>2.0.5</version>
+      </dependency>
+      <dependency>
+        <groupId>org.eclipse.angus</groupId>
+        <artifactId>dsn</artifactId>
+        <version>2.0.5</version>
+      </dependency>
+      <dependency>
+        <groupId>org.eclipse.angus</groupId>
+        <artifactId>gimap</artifactId>
+        <version>2.0.5</version>
+      </dependency>
+      <dependency>
+        <groupId>org.eclipse.angus</groupId>
+        <artifactId>imap</artifactId>
+        <version>2.0.5</version>
+      </dependency>
+      <dependency>
+        <groupId>org.eclipse.angus</groupId>
+        <artifactId>jakarta.mail</artifactId>
+        <version>2.0.5</version>
+      </dependency>
+      <dependency>
+        <groupId>org.eclipse.angus</groupId>
+        <artifactId>logging-mailhandler</artifactId>
+        <version>2.0.5</version>
+      </dependency>
+      <dependency>
+        <groupId>org.eclipse.angus</groupId>
+        <artifactId>pop3</artifactId>
+        <version>2.0.5</version>
+      </dependency>
+      <dependency>
+        <groupId>org.eclipse.angus</groupId>
+        <artifactId>smtp</artifactId>
+        <version>2.0.5</version>
+      </dependency>
+      <dependency>
+        <groupId>org.aspectj</groupId>
+        <artifactId>aspectjrt</artifactId>
+        <version>1.9.25.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.aspectj</groupId>
+        <artifactId>aspectjtools</artifactId>
+        <version>1.9.25.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.aspectj</groupId>
+        <artifactId>aspectjweaver</artifactId>
+        <version>1.9.25.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.awaitility</groupId>
+        <artifactId>awaitility</artifactId>
+        <version>4.3.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.awaitility</groupId>
+        <artifactId>awaitility-groovy</artifactId>
+        <version>4.3.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.awaitility</groupId>
+        <artifactId>awaitility-kotlin</artifactId>
+        <version>4.3.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.awaitility</groupId>
+        <artifactId>awaitility-scala</artifactId>
+        <version>4.3.0</version>
+      </dependency>
+      <dependency>
+        <groupId>net.bytebuddy</groupId>
+        <artifactId>byte-buddy</artifactId>
+        <version>1.18.10</version>
+      </dependency>
+      <dependency>
+        <groupId>net.bytebuddy</groupId>
+        <artifactId>byte-buddy-agent</artifactId>
+        <version>1.18.10</version>
+      </dependency>
+      <dependency>
+        <groupId>org.cache2k</groupId>
+        <artifactId>cache2k-api</artifactId>
+        <version>2.6.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.cache2k</groupId>
+        <artifactId>cache2k-config</artifactId>
+        <version>2.6.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.cache2k</groupId>
+        <artifactId>cache2k-core</artifactId>
+        <version>2.6.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.cache2k</groupId>
+        <artifactId>cache2k-jcache</artifactId>
+        <version>2.6.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.cache2k</groupId>
+        <artifactId>cache2k-micrometer</artifactId>
+        <version>2.6.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.cache2k</groupId>
+        <artifactId>cache2k-spring</artifactId>
+        <version>2.6.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>com.github.ben-manes.caffeine</groupId>
+        <artifactId>caffeine</artifactId>
+        <version>3.2.4</version>
+      </dependency>
+      <dependency>
+        <groupId>com.github.ben-manes.caffeine</groupId>
+        <artifactId>guava</artifactId>
+        <version>3.2.4</version>
+      </dependency>
+      <dependency>
+        <groupId>com.github.ben-manes.caffeine</groupId>
+        <artifactId>jcache</artifactId>
+        <version>3.2.4</version>
+      </dependency>
+      <dependency>
+        <groupId>com.github.ben-manes.caffeine</groupId>
+        <artifactId>simulator</artifactId>
+        <version>3.2.4</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.cassandra</groupId>
+        <artifactId>java-driver-core</artifactId>
+        <version>4.19.3</version>
+      </dependency>
+      <dependency>
+        <groupId>com.fasterxml</groupId>
+        <artifactId>classmate</artifactId>
+        <version>1.7.3</version>
+      </dependency>
+      <dependency>
+        <groupId>commons-codec</groupId>
+        <artifactId>commons-codec</artifactId>
+        <version>1.21.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-dbcp2</artifactId>
+        <version>2.14.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-lang3</artifactId>
+        <version>3.20.0</version>
+      </dependency>
+      <dependency>
+        <groupId>commons-logging</groupId>
+        <artifactId>commons-logging</artifactId>
+        <version>1.3.6</version>
+      </dependency>
+      <dependency>
+        <groupId>commons-pool</groupId>
+        <artifactId>commons-pool</artifactId>
+        <version>1.6</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-pool2</artifactId>
+        <version>2.13.1</version>
+      </dependency>
+      <dependency>
+        <groupId>com.couchbase.client</groupId>
+        <artifactId>java-client</artifactId>
+        <version>3.11.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.crac</groupId>
+        <artifactId>crac</artifactId>
+        <version>1.5.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.ibm.db2</groupId>
+        <artifactId>jcc</artifactId>
+        <version>12.1.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>io.spring.gradle</groupId>
+        <artifactId>dependency-management-plugin</artifactId>
+        <version>1.1.7</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.derby</groupId>
+        <artifactId>derby</artifactId>
+        <version>10.16.1.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.derby</groupId>
+        <artifactId>derbyclient</artifactId>
+        <version>10.16.1.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.derby</groupId>
+        <artifactId>derbynet</artifactId>
+        <version>10.16.1.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.derby</groupId>
+        <artifactId>derbyoptionaltools</artifactId>
+        <version>10.16.1.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.derby</groupId>
+        <artifactId>derbyshared</artifactId>
+        <version>10.16.1.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.derby</groupId>
+        <artifactId>derbytools</artifactId>
+        <version>10.16.1.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.ehcache</groupId>
+        <artifactId>ehcache</artifactId>
+        <version>3.12.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.ehcache</groupId>
+        <artifactId>ehcache</artifactId>
+        <version>3.12.0</version>
+        <classifier>jakarta</classifier>
+      </dependency>
+      <dependency>
+        <groupId>org.ehcache</groupId>
+        <artifactId>ehcache-clustered</artifactId>
+        <version>3.12.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.ehcache</groupId>
+        <artifactId>ehcache-transactions</artifactId>
+        <version>3.12.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.ehcache</groupId>
+        <artifactId>ehcache-transactions</artifactId>
+        <version>3.12.0</version>
+        <classifier>jakarta</classifier>
+      </dependency>
+      <dependency>
+        <groupId>co.elastic.clients</groupId>
+        <artifactId>elasticsearch-java</artifactId>
+        <version>9.4.2</version>
+      </dependency>
+      <dependency>
+        <groupId>co.elastic.clients</groupId>
+        <artifactId>elasticsearch-rest5-client</artifactId>
+        <version>9.4.2</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-command-test-connection</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-commandline</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-core</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-database-cassandra</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-database-db2</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-database-derby</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-database-hsqldb</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-database-informix</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-database-nc-couchbase</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-database-nc-mongodb</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-database-oracle</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-database-postgresql</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-database-redshift</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-database-saphana</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-database-snowflake</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-database-sybasease</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-firebird</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-gcp-bigquery</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-gcp-spanner</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-mysql</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-singlestore</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.flywaydb</groupId>
+        <artifactId>flyway-sqlserver</artifactId>
+        <version>12.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.freemarker</groupId>
+        <artifactId>freemarker</artifactId>
+        <version>2.3.34</version>
+      </dependency>
+      <dependency>
+        <groupId>org.glassfish.jaxb</groupId>
+        <artifactId>codemodel</artifactId>
+        <version>4.0.9</version>
+      </dependency>
+      <dependency>
+        <groupId>org.glassfish.jaxb</groupId>
+        <artifactId>jaxb-core</artifactId>
+        <version>4.0.9</version>
+      </dependency>
+      <dependency>
+        <groupId>org.glassfish.jaxb</groupId>
+        <artifactId>jaxb-jxc</artifactId>
+        <version>4.0.9</version>
+      </dependency>
+      <dependency>
+        <groupId>org.glassfish.jaxb</groupId>
+        <artifactId>jaxb-runtime</artifactId>
+        <version>4.0.9</version>
+      </dependency>
+      <dependency>
+        <groupId>org.glassfish.jaxb</groupId>
+        <artifactId>jaxb-xjc</artifactId>
+        <version>4.0.9</version>
+      </dependency>
+      <dependency>
+        <groupId>org.glassfish.jaxb</groupId>
+        <artifactId>txw2</artifactId>
+        <version>4.0.9</version>
+      </dependency>
+      <dependency>
+        <groupId>org.glassfish.jaxb</groupId>
+        <artifactId>xsom</artifactId>
+        <version>4.0.9</version>
+      </dependency>
+      <dependency>
+        <groupId>com.sun.xml.bind</groupId>
+        <artifactId>jaxb-core</artifactId>
+        <version>4.0.9</version>
+      </dependency>
+      <dependency>
+        <groupId>com.sun.xml.bind</groupId>
+        <artifactId>jaxb-impl</artifactId>
+        <version>4.0.9</version>
+      </dependency>
+      <dependency>
+        <groupId>com.sun.xml.bind</groupId>
+        <artifactId>jaxb-jxc</artifactId>
+        <version>4.0.9</version>
+      </dependency>
+      <dependency>
+        <groupId>com.sun.xml.bind</groupId>
+        <artifactId>jaxb-osgi</artifactId>
+        <version>4.0.9</version>
+      </dependency>
+      <dependency>
+        <groupId>com.sun.xml.bind</groupId>
+        <artifactId>jaxb-xjc</artifactId>
+        <version>4.0.9</version>
+      </dependency>
+      <dependency>
+        <groupId>org.glassfish.web</groupId>
+        <artifactId>jakarta.servlet.jsp.jstl</artifactId>
+        <version>3.0.1</version>
+      </dependency>
+      <dependency>
+        <groupId>com.graphql-java</groupId>
+        <artifactId>graphql-java</artifactId>
+        <version>25.0</version>
+      </dependency>
+      <dependency>
+        <groupId>io.grpc</groupId>
+        <artifactId>grpc-kotlin-stub</artifactId>
+        <version>1.5.0</version>
+        <exclusions>
+          <exclusion>
+            <groupId>javax.annotation</groupId>
+            <artifactId>javax.annotation-api</artifactId>
+          </exclusion>
+        </exclusions>
+      </dependency>
+      <dependency>
+        <groupId>com.google.code.gson</groupId>
+        <artifactId>gson</artifactId>
+        <version>2.13.2</version>
+      </dependency>
+      <dependency>
+        <groupId>com.h2database</groupId>
+        <artifactId>h2</artifactId>
+        <version>2.4.240</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hamcrest</groupId>
+        <artifactId>hamcrest</artifactId>
+        <version>3.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hamcrest</groupId>
+        <artifactId>hamcrest-core</artifactId>
+        <version>3.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hamcrest</groupId>
+        <artifactId>hamcrest-library</artifactId>
+        <version>3.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.hazelcast</groupId>
+        <artifactId>hazelcast</artifactId>
+        <version>5.5.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.hazelcast</groupId>
+        <artifactId>hazelcast-spring</artifactId>
+        <version>5.5.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.orm</groupId>
+        <artifactId>hibernate-agroal</artifactId>
+        <version>7.4.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.orm</groupId>
+        <artifactId>hibernate-ant</artifactId>
+        <version>7.4.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.orm</groupId>
+        <artifactId>hibernate-c3p0</artifactId>
+        <version>7.4.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.orm</groupId>
+        <artifactId>hibernate-community-dialects</artifactId>
+        <version>7.4.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.orm</groupId>
+        <artifactId>hibernate-core</artifactId>
+        <version>7.4.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.orm</groupId>
+        <artifactId>hibernate-envers</artifactId>
+        <version>7.4.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.orm</groupId>
+        <artifactId>hibernate-graalvm</artifactId>
+        <version>7.4.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.orm</groupId>
+        <artifactId>hibernate-hikaricp</artifactId>
+        <version>7.4.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.orm</groupId>
+        <artifactId>hibernate-jcache</artifactId>
+        <version>7.4.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.orm</groupId>
+        <artifactId>hibernate-micrometer</artifactId>
+        <version>7.4.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.orm</groupId>
+        <artifactId>hibernate-processor</artifactId>
+        <version>7.4.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.orm</groupId>
+        <artifactId>hibernate-scan-jandex</artifactId>
+        <version>7.4.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.orm</groupId>
+        <artifactId>hibernate-spatial</artifactId>
+        <version>7.4.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.orm</groupId>
+        <artifactId>hibernate-testing</artifactId>
+        <version>7.4.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.orm</groupId>
+        <artifactId>hibernate-vector</artifactId>
+        <version>7.4.1.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.validator</groupId>
+        <artifactId>hibernate-validator</artifactId>
+        <version>9.1.0.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hibernate.validator</groupId>
+        <artifactId>hibernate-validator-annotation-processor</artifactId>
+        <version>9.1.0.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>com.zaxxer</groupId>
+        <artifactId>HikariCP</artifactId>
+        <version>7.0.2</version>
+      </dependency>
+      <dependency>
+        <groupId>org.hsqldb</groupId>
+        <artifactId>hsqldb</artifactId>
+        <version>2.7.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.htmlunit</groupId>
+        <artifactId>htmlunit</artifactId>
+        <version>4.21.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents</groupId>
+        <artifactId>httpasyncclient</artifactId>
+        <version>4.1.5</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents.client5</groupId>
+        <artifactId>httpclient5</artifactId>
+        <version>5.6.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents.client5</groupId>
+        <artifactId>httpclient5-cache</artifactId>
+        <version>5.6.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents.client5</groupId>
+        <artifactId>httpclient5-fluent</artifactId>
+        <version>5.6.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents.client5</groupId>
+        <artifactId>httpclient5-observation</artifactId>
+        <version>5.6.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents</groupId>
+        <artifactId>httpcore</artifactId>
+        <version>4.4.16</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents</groupId>
+        <artifactId>httpcore-nio</artifactId>
+        <version>4.4.16</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents.core5</groupId>
+        <artifactId>httpcore5</artifactId>
+        <version>5.4.2</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents.core5</groupId>
+        <artifactId>httpcore5-h2</artifactId>
+        <version>5.4.2</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.httpcomponents.core5</groupId>
+        <artifactId>httpcore5-reactive</artifactId>
+        <version>5.4.2</version>
+      </dependency>
+      <dependency>
+        <groupId>org.influxdb</groupId>
+        <artifactId>influxdb-java</artifactId>
+        <version>2.25</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.activation</groupId>
+        <artifactId>jakarta.activation-api</artifactId>
+        <version>2.1.4</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.annotation</groupId>
+        <artifactId>jakarta.annotation-api</artifactId>
+        <version>3.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.inject</groupId>
+        <artifactId>jakarta.inject-api</artifactId>
+        <version>2.0.1</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.jms</groupId>
+        <artifactId>jakarta.jms-api</artifactId>
+        <version>3.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.json</groupId>
+        <artifactId>jakarta.json-api</artifactId>
+        <version>2.1.3</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.json.bind</groupId>
+        <artifactId>jakarta.json.bind-api</artifactId>
+        <version>3.0.2</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.mail</groupId>
+        <artifactId>jakarta.mail-api</artifactId>
+        <version>2.1.5</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.management.j2ee</groupId>
+        <artifactId>jakarta.management.j2ee-api</artifactId>
+        <version>1.1.4</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.persistence</groupId>
+        <artifactId>jakarta.persistence-api</artifactId>
+        <version>3.2.0</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.servlet</groupId>
+        <artifactId>jakarta.servlet-api</artifactId>
+        <version>6.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.servlet.jsp.jstl</groupId>
+        <artifactId>jakarta.servlet.jsp.jstl-api</artifactId>
+        <version>3.0.2</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.transaction</groupId>
+        <artifactId>jakarta.transaction-api</artifactId>
+        <version>2.0.1</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.validation</groupId>
+        <artifactId>jakarta.validation-api</artifactId>
+        <version>3.1.1</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.websocket</groupId>
+        <artifactId>jakarta.websocket-api</artifactId>
+        <version>2.2.0</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.websocket</groupId>
+        <artifactId>jakarta.websocket-client-api</artifactId>
+        <version>2.2.0</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.ws.rs</groupId>
+        <artifactId>jakarta.ws.rs-api</artifactId>
+        <version>4.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.xml.bind</groupId>
+        <artifactId>jakarta.xml.bind-api</artifactId>
+        <version>4.0.5</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.xml.soap</groupId>
+        <artifactId>jakarta.xml.soap-api</artifactId>
+        <version>3.0.2</version>
+      </dependency>
+      <dependency>
+        <groupId>jakarta.xml.ws</groupId>
+        <artifactId>jakarta.xml.ws-api</artifactId>
+        <version>4.0.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.codehaus.janino</groupId>
+        <artifactId>commons-compiler</artifactId>
+        <version>3.1.12</version>
+      </dependency>
+      <dependency>
+        <groupId>org.codehaus.janino</groupId>
+        <artifactId>commons-compiler-jdk</artifactId>
+        <version>3.1.12</version>
+      </dependency>
+      <dependency>
+        <groupId>org.codehaus.janino</groupId>
+        <artifactId>janino</artifactId>
+        <version>3.1.12</version>
+      </dependency>
+      <dependency>
+        <groupId>javax.cache</groupId>
+        <artifactId>cache-api</artifactId>
+        <version>1.1.1</version>
+      </dependency>
+      <dependency>
+        <groupId>javax.money</groupId>
+        <artifactId>money-api</artifactId>
+        <version>1.1</version>
+      </dependency>
+      <dependency>
+        <groupId>jaxen</groupId>
+        <artifactId>jaxen</artifactId>
+        <version>2.0.6</version>
+      </dependency>
+      <dependency>
+        <groupId>org.firebirdsql.jdbc</groupId>
+        <artifactId>jaybird</artifactId>
+        <version>6.0.5</version>
+      </dependency>
+      <dependency>
+        <groupId>org.jboss.logging</groupId>
+        <artifactId>jboss-logging</artifactId>
+        <version>3.6.3.Final</version>
+      </dependency>
+      <dependency>
+        <groupId>org.jdom</groupId>
+        <artifactId>jdom2</artifactId>
+        <version>2.0.6.1</version>
+      </dependency>
+      <dependency>
+        <groupId>redis.clients</groupId>
+        <artifactId>jedis</artifactId>
+        <version>7.4.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.eclipse.jetty</groupId>
+        <artifactId>jetty-reactive-httpclient</artifactId>
+        <version>4.1.5</version>
+      </dependency>
+      <dependency>
+        <groupId>com.samskivert</groupId>
+        <artifactId>jmustache</artifactId>
+        <version>1.16</version>
+      </dependency>
+      <dependency>
+        <groupId>com.jayway.jsonpath</groupId>
+        <artifactId>json-path</artifactId>
+        <version>2.10.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.jayway.jsonpath</groupId>
+        <artifactId>json-path-assert</artifactId>
+        <version>2.10.0</version>
+      </dependency>
+      <dependency>
+        <groupId>net.minidev</groupId>
+        <artifactId>json-smart</artifactId>
+        <version>2.6.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.skyscreamer</groupId>
+        <artifactId>jsonassert</artifactId>
+        <version>1.5.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.jspecify</groupId>
+        <artifactId>jspecify</artifactId>
+        <version>1.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>net.sourceforge.jtds</groupId>
+        <artifactId>jtds</artifactId>
+        <version>1.3.1</version>
+      </dependency>
+      <dependency>
+        <groupId>junit</groupId>
+        <artifactId>junit</artifactId>
+        <version>4.13.2</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>connect</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>connect-api</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>connect-basic-auth-extension</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>connect-file</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>connect-json</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>connect-mirror</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>connect-mirror-client</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>connect-runtime</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>connect-transforms</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>generator</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka-clients</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka-clients</artifactId>
+        <version>4.2.1</version>
+        <classifier>test</classifier>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka-metadata</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka-raft</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka-server</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka-server-common</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka-server-common</artifactId>
+        <version>4.2.1</version>
+        <classifier>test</classifier>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka-shell</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka-storage</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka-storage-api</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka-streams</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka-streams-scala_2.13</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka-streams-test-utils</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka-tools</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka_2.13</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>kafka_2.13</artifactId>
+        <version>4.2.1</version>
+        <classifier>test</classifier>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.kafka</groupId>
+        <artifactId>trogdor</artifactId>
+        <version>4.2.1</version>
+      </dependency>
+      <dependency>
+        <groupId>io.lettuce</groupId>
+        <artifactId>lettuce-core</artifactId>
+        <version>7.5.2.RELEASE</version>
+      </dependency>
+      <dependency>
+        <groupId>org.liquibase</groupId>
+        <artifactId>liquibase-cdi</artifactId>
+        <version>5.0.3</version>
+      </dependency>
+      <dependency>
+        <groupId>org.liquibase</groupId>
+        <artifactId>liquibase-core</artifactId>
+        <version>5.0.3</version>
+      </dependency>
+      <dependency>
+        <groupId>ch.qos.logback</groupId>
+        <artifactId>logback-classic</artifactId>
+        <version>1.5.34</version>
+      </dependency>
+      <dependency>
+        <groupId>ch.qos.logback</groupId>
+        <artifactId>logback-core</artifactId>
+        <version>1.5.34</version>
+      </dependency>
+      <dependency>
+        <groupId>org.projectlombok</groupId>
+        <artifactId>lombok</artifactId>
+        <version>1.18.46</version>
+      </dependency>
+      <dependency>
+        <groupId>org.mariadb.jdbc</groupId>
+        <artifactId>mariadb-java-client</artifactId>
+        <version>3.5.8</version>
+      </dependency>
+      <dependency>
+        <groupId>io.micrometer</groupId>
+        <artifactId>micrometer-registry-stackdriver</artifactId>
+        <version>1.17.0</version>
+        <exclusions>
+          <exclusion>
+            <groupId>javax.annotation</groupId>
+            <artifactId>javax.annotation-api</artifactId>
+          </exclusion>
+        </exclusions>
+      </dependency>
+      <dependency>
+        <groupId>com.microsoft.sqlserver</groupId>
+        <artifactId>mssql-jdbc</artifactId>
+        <version>13.4.0.jre11</version>
+      </dependency>
+      <dependency>
+        <groupId>com.mysql</groupId>
+        <artifactId>mysql-connector-j</artifactId>
+        <version>9.7.0</version>
+        <exclusions>
+          <exclusion>
+            <groupId>com.google.protobuf</groupId>
+            <artifactId>protobuf-java</artifactId>
+          </exclusion>
+        </exclusions>
+      </dependency>
+      <dependency>
+        <groupId>net.sourceforge.nekohtml</groupId>
+        <artifactId>nekohtml</artifactId>
+        <version>1.9.22</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.ha</groupId>
+        <artifactId>ons</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.ha</groupId>
+        <artifactId>simplefan</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.jdbc</groupId>
+        <artifactId>ojdbc11</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.jdbc</groupId>
+        <artifactId>ojdbc11-production</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.jdbc</groupId>
+        <artifactId>ojdbc17</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.jdbc</groupId>
+        <artifactId>ojdbc17-production</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.jdbc</groupId>
+        <artifactId>ojdbc8</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.jdbc</groupId>
+        <artifactId>ojdbc8-production</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.jdbc</groupId>
+        <artifactId>rsi</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.jdbc</groupId>
+        <artifactId>ucp</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.jdbc</groupId>
+        <artifactId>ucp11</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.jdbc</groupId>
+        <artifactId>ucp17</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.nls</groupId>
+        <artifactId>orai18n</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.security</groupId>
+        <artifactId>oraclepki</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.xml</groupId>
+        <artifactId>xdb</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.xml</groupId>
+        <artifactId>xmlparserv2</artifactId>
+        <version>23.26.2.0.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.oracle.database.r2dbc</groupId>
+        <artifactId>oracle-r2dbc</artifactId>
+        <version>1.3.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.messaginghub</groupId>
+        <artifactId>pooled-jms</artifactId>
+        <version>3.2.2</version>
+      </dependency>
+      <dependency>
+        <groupId>org.postgresql</groupId>
+        <artifactId>postgresql</artifactId>
+        <version>42.7.11</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.qpid</groupId>
+        <artifactId>protonj2</artifactId>
+        <version>1.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.apache.qpid</groupId>
+        <artifactId>protonj2-client</artifactId>
+        <version>1.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.google.api.grpc</groupId>
+        <artifactId>proto-google-common-protos</artifactId>
+        <version>2.70.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.quartz-scheduler</groupId>
+        <artifactId>quartz</artifactId>
+        <version>2.5.2</version>
+      </dependency>
+      <dependency>
+        <groupId>org.quartz-scheduler</groupId>
+        <artifactId>quartz-jobs</artifactId>
+        <version>2.5.2</version>
+      </dependency>
+      <dependency>
+        <groupId>io.r2dbc</groupId>
+        <artifactId>r2dbc-h2</artifactId>
+        <version>1.1.0.RELEASE</version>
+      </dependency>
+      <dependency>
+        <groupId>org.mariadb</groupId>
+        <artifactId>r2dbc-mariadb</artifactId>
+        <version>1.4.0</version>
+      </dependency>
+      <dependency>
+        <groupId>io.r2dbc</groupId>
+        <artifactId>r2dbc-mssql</artifactId>
+        <version>1.0.4.RELEASE</version>
+      </dependency>
+      <dependency>
+        <groupId>io.asyncer</groupId>
+        <artifactId>r2dbc-mysql</artifactId>
+        <version>1.4.2</version>
+      </dependency>
+      <dependency>
+        <groupId>io.r2dbc</groupId>
+        <artifactId>r2dbc-pool</artifactId>
+        <version>1.0.2.RELEASE</version>
+      </dependency>
+      <dependency>
+        <groupId>org.postgresql</groupId>
+        <artifactId>r2dbc-postgresql</artifactId>
+        <version>1.1.1.RELEASE</version>
+      </dependency>
+      <dependency>
+        <groupId>io.r2dbc</groupId>
+        <artifactId>r2dbc-proxy</artifactId>
+        <version>1.1.6.RELEASE</version>
+      </dependency>
+      <dependency>
+        <groupId>io.r2dbc</groupId>
+        <artifactId>r2dbc-spi</artifactId>
+        <version>1.0.0.RELEASE</version>
+      </dependency>
+      <dependency>
+        <groupId>com.rabbitmq</groupId>
+        <artifactId>amqp-client</artifactId>
+        <version>5.30.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.rabbitmq</groupId>
+        <artifactId>stream-client</artifactId>
+        <version>1.6.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.reactivestreams</groupId>
+        <artifactId>reactive-streams</artifactId>
+        <version>1.0.4</version>
+      </dependency>
+      <dependency>
+        <groupId>io.reactivex.rxjava3</groupId>
+        <artifactId>rxjava</artifactId>
+        <version>3.1.12</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-activemq</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-actuator</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-actuator-autoconfigure</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-amqp</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-artemis</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-autoconfigure</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-autoconfigure-classic</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-autoconfigure-classic-modules</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-autoconfigure-processor</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-batch</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-batch-data-mongodb</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-batch-jdbc</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-buildpack-platform</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-cache</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-cache-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-cassandra</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-cloudfoundry</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-configuration-metadata</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-configuration-processor</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-couchbase</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-cassandra</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-cassandra-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-commons</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-couchbase</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-couchbase-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-elasticsearch</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-elasticsearch-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-jdbc</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-jdbc-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-jpa</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-jpa-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-ldap</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-ldap-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-mongodb</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-mongodb-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-neo4j</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-neo4j-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-r2dbc</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-r2dbc-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-redis</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-redis-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-data-rest</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-devtools</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-docker-compose</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-elasticsearch</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-flyway</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-freemarker</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-graphql</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-graphql-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-grpc-client</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-grpc-server</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-grpc-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-groovy-templates</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-gson</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-h2console</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-hateoas</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-hazelcast</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-health</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-hibernate</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-http-client</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-http-codec</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-http-converter</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-integration</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-jackson</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-jackson2</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-jarmode-tools</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-jdbc</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-jdbc-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-jersey</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-jetty</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-jms</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-jooq</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-jooq-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-jpa</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-jpa-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-jsonb</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-kafka</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-kotlinx-serialization-json</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-ldap</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-liquibase</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-loader</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-mail</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-micrometer-metrics</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-micrometer-metrics-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-micrometer-observation</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-micrometer-tracing</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-micrometer-tracing-brave</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-micrometer-tracing-opentelemetry</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-micrometer-tracing-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-mongodb</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-mustache</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-neo4j</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-netty</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-opentelemetry</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-persistence</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-properties-migrator</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-pulsar</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-quartz</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-r2dbc</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-reactor</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-reactor-netty</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-restclient</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-restclient-test</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-restdocs</artifactId>
+        <version>4.1.0</version>
+      </dependency>
+      <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-resttestclient</artifactId>
+        <version>4.1.0</version>
