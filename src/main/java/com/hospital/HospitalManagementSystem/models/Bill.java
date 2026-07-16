@@ -15,8 +15,8 @@ import lombok.*;
 public class Bill {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long id;
-    private long patientId;
+    private Long id;
+    private Long patientId;
     private double amount;
     private String status;
 

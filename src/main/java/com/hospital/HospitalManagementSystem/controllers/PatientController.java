@@ -3,6 +3,7 @@ package com.hospital.HospitalManagementSystem.controllers;
 import com.hospital.HospitalManagementSystem.Service.PatientService;
 import com.hospital.HospitalManagementSystem.models.Patient;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.Page;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -14,9 +15,10 @@ public class PatientController {
     private PatientService patientService;
 
     @GetMapping
-    public List<Patient> getAllPatients(){
+    public Page<Patient> getAllPatients(@RequestParam(defaultValue = "0")int page,
+                                        @RequestParam(defaultValue = "2")int size){
         System.out.println("Fetching the patients");
-        return patientService.getAllPatient();
+        return patientService.getAllPatient(page,size);
 
     }
 

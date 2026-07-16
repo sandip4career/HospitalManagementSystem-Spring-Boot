@@ -18,9 +18,9 @@ import lombok.*;
 public class Appointment {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long id;
-    private long patientId;
-    private long doctorId;
+    private Long id;
+    private Long patientId;
+    private Long doctorId;
     private String date;
 
 }

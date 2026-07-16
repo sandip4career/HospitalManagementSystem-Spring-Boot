@@ -5,9 +5,11 @@ import com.hospital.HospitalManagementSystem.repository.PatientRepository;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
 import org.springframework.stereotype.Service;
 
-import java.util.List;
+import org.springframework.data.domain.Pageable;
 import java.util.Optional;
 
 @Service
@@ -18,10 +20,11 @@ public class PatientService {
     @Autowired
     private PatientRepository patientRepository;
 
-    public List<Patient> getAllPatient(){
+    public Page<Patient> getAllPatient(int page, int size){
         try {
             System.out.println("into service layer");
-            return patientRepository.findAll();
+            Pageable pageable = (Pageable) PageRequest.of(page, size);
+            return patientRepository.findAll(pageable);
         }catch (Exception e){
             System.out.println("Error Message:"+ e.getMessage());
             logger.error("An error occurred while fetching all patients: {}",e.getMessage(),e);

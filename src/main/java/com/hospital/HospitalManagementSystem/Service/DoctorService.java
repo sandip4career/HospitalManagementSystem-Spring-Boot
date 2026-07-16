@@ -5,9 +5,11 @@ import com.hospital.HospitalManagementSystem.repository.DoctorRepository;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
 
-import java.util.List;
 import java.util.Optional;
 
 @Service
@@ -18,18 +20,17 @@ public class DoctorService {
     @Autowired
     private DoctorRepository doctorRepository;
 
-    // GET ALL DOCTORS
-    public List<Doctor> getAllDoctors() {
+    public Page<Doctor> getAllDoctors(int page, int size) {
         try {
             System.out.println("into doctor service layer");
-            return doctorRepository.findAll();
+            Pageable pageable = PageRequest.of(page, size);
+            return doctorRepository.findAll(pageable);
         } catch (Exception e) {
             logger.error("An error occurred while fetching all doctors: {}", e.getMessage(), e);
             return null;
         }
     }
 
-    // GET DOCTOR BY ID
     public Doctor getDoctorById(Long id) {
         try {
             Optional<Doctor> doctor = doctorRepository.findById(id);
@@ -40,7 +41,6 @@ public class DoctorService {
         }
     }
 
-    // CREATE DOCTOR
     public Doctor createDoctor(Doctor doctor) {
         try {
             doctorRepository.save(doctor);
@@ -51,7 +51,6 @@ public class DoctorService {
         }
     }
 
-    // DELETE DOCTOR
     public void deleteDoctor(Long id) {
         try {
             logger.info("Deleting doctor with id: {}", id);
@@ -61,7 +60,6 @@ public class DoctorService {
         }
     }
 
-    // UPDATE DOCTOR
     public Doctor updateDoctor(Long id, Doctor updatedDoctor) {
         try {
             Optional<Doctor> existingDoctor = doctorRepository.findById(id);
