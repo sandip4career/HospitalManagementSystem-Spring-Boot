@@ -1,5 +1,3 @@
-# HospitalManagementSystem-Spring-Boot
-
 # Hospital Management System
 
 A backend Hospital Management System built using **Java, Spring Boot, Spring Data JPA, and MySQL**. This project provides RESTful APIs to manage hospital operations, including patients, doctors, appointments, and billing. It follows a layered architecture (Controller, Service, Repository) to ensure clean, scalable, and maintainable code.
